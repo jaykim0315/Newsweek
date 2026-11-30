@@ -1,17 +1,17 @@
 {
-  "issue_date": "2026-11-23",
-  "issue_number": 26,
+  "issue_date": "2026-11-30",
+  "issue_number": 27,
   "front_page": {
     "top": {
-      "id": "d82f8c3e2fd3a7b1252948a4416a6d4a",
+      "id": "23eb9cffd388a132f9dcf0532f7e5753",
       "source_id": "daehong",
       "source_name": "대홍기획 블로그",
       "category": "marketing",
-      "title": "대홍기획 11월호 새소식",
-      "headline": "대홍기획 11월호 새소",
-      "url": "https://blog.daehong.com/994",
-      "published": "2026-11-19T06:53:30+00:00",
-      "summary": "&lsquo;시리즈L&rsquo;, 열 번째 아티스트 &lsquo;적재&rsquo; 연말 공연 개최 대홍기획이 기획&middot;제작하는 오리지널 공연 프로젝트 &lsquo;시리즈L(SERIES.L)&rsquo;이 열 번째 아티스트 적재와 함께 연말 공연을 선보인다. 이번 공연은 오는 12월 29일 롯데콘서트홀에서 열린다. 이번 공연의 부제는 &lsquo;울림&rsquo;과 &lsquo;공명&rsquo;을 뜻하는 &lsquo;레조넌스(Resonance)&rsquo;로, 적재의 기타 연주를 중심으로 서로 다른 악기들이 어우러지며 음악",
+      "title": "2026년 11월호",
+      "headline": "2026년 11월호",
+      "url": "https://blog.daehong.com/998",
+      "published": "2026-11-25T01:25:23+00:00",
+      "summary": "안녕하세요. 대홍기획 &lt;D magazine&gt;입니다. &nbsp; 익숙한 일상을 조금만 다른 시선으로 바라봐도 새로운 가능성이 보입니다. 당연하게 여겼던 방식에서 벗어나거나 엉뚱한 상상을 현실로 옮기는 과정에서 의외의 즐거움을 발견하기도 하죠. 이번 뉴스레터를 통해 기분 좋은 발상의 전환을 경험하고 새로운 영감도 얻어가시길 바랍니다! 이번 호 ⏰3초 요약 Campaign | 네이버페이_반전과 유머로 새로운 결제를 알리다 Trend | 야, 너도 바이브 코딩 할 수 있어! Editor X | 지쳤나요, 휴먼? 그렇다면 잠시만",
       "keywords": [],
       "score_total": 0,
       "score_breakdown": {
@@ -22,20 +22,20 @@
         "newsworthy": 0
       },
       "has_lead_image": true,
-      "image_url": "https://blog.kakaocdn.net/dn/tLApk/dJMcaaOsqDt/R8v6cSKKkynGkMjuDtwvM0/img.jpg",
+      "image_url": "https://img2.stibee.com/22121_3720605_1795501449730632775.png",
       "image_width_hint": 600
     },
     "sides": [
       {
-        "id": "af7e9cd89f4ed9f8142f78ae2a1582a0",
-        "source_id": "uppity",
-        "source_name": "어피티 머니레터",
-        "category": "economy",
-        "title": "미국 증시 급락, 아직 바닥이 아니라고요?",
-        "headline": "미국 증시 급락, 아직",
-        "url": "https://uppity.co.kr/%eb%af%b8%ea%b5%ad-%ec%a6%9d%ec%8b%9c-%ea%b8%89%eb%9d%bd-%ec%95%84%ec%a7%81-%eb%b0%94%eb%8b%a5%ec%9d%b4-%ec%95%84%eb%8b%88%eb%9d%bc%ea%b3%a0%ec%9a%94/",
-        "published": "2026-11-23T01:11:02+00:00",
-        "summary": "글, JYP 나스닥100, 연초보다도 낮아졌어요 지난주 미국 증시는 주요 지수가 일제히 급락했어요. 20일(현지 시각) 기준 다우와 S&amp;P500은 직전 최고점보다 10% 이상 떨어지며 ‘ 조정 국면 ’에 들어섰어요. S&amp;P500은 7거래일 연속 하락해 코로나19 팬데믹 초기인 2020년 2월 이후 가장 긴 연속 하락을 기록했어요. 기술주 중심의 나스닥100은 올해 상승분을 모두 반납하며 연초 대비 수익률이 마이너스로 돌아섰고요. 특히 반도체주의 하락이 두드러졌어요. 엔비디아와 마이크론, AMD, 브로드컴 등 주요 반도",
+        "id": "d6ab737bf0177a9a16f0441682384043",
+        "source_id": "daehong",
+        "source_name": "대홍기획 블로그",
+        "category": "marketing",
+        "title": "느낌대로 코딩",
+        "headline": "느낌대로 코딩",
+        "url": "https://blog.daehong.com/997",
+        "published": "2026-11-23T04:52:44+00:00",
+        "summary": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -46,19 +46,19 @@
           "newsworthy": 0
         },
         "has_lead_image": true,
-        "image_url": "https://uppity.co.kr/wp-content/uploads/2026/11/2150794391.jpg",
-        "image_width_hint": 800
+        "image_url": "https://blog.kakaocdn.net/dn/P4sTA/dJMcaaHKCQm/m1jpJ17orbqdh38kCBDAXK/img.jpg",
+        "image_width_hint": 640
       },
       {
-        "id": "af273cce07c2ed4c626c0b88d5fd6e36",
-        "source_id": "uppity",
-        "source_name": "어피티 머니레터",
-        "category": "economy",
-        "title": "💰미국 증시, 급락이 또 다른 매도를 부른다고?",
-        "headline": "💰미국 증시, 급락이 ",
-        "url": "https://uppity.co.kr/%f0%9f%92%b0%eb%af%b8%ea%b5%ad-%ec%a6%9d%ec%8b%9c-%ea%b8%89%eb%9d%bd%ec%9d%b4-%eb%98%90-%eb%8b%a4%eb%a5%b8-%eb%a7%a4%eb%8f%84%eb%a5%bc-%eb%b6%80%eb%a5%b8%eb%8b%a4%ea%b3%a0/",
-        "published": "2026-11-23T01:07:28+00:00",
-        "summary": "#미국증시 #나스닥100 #미국기준금리 #AI투자 #반도체주 #공포탐욕지수 2026. 11. 23. (월) | 구독하기 코스피 4,869.96 ▼ 267.93 (-5.21%) 코스닥 645.68 ▼ 39.13 (-5.71%) 원-달러 환율 1,336.20원 ▲ 6.20원 (+0.47%) 직전 거래일 오후 3시 30분 기준 독자님은 겨울에 목도리를 하시나요? 두툼한 외투를 입어도 옷깃 사이로 찬바람이 들어오면 몸이 움츠러들어요. 목도리로 목을 감싸면 찬바람에 드러난 피부로 열이 빠져나가는 걸 줄여줘요. 올겨울엔 맘에 드는 색에 피부에",
+        "id": "7f947e026c17611ba84615bdd0f4fc4a",
+        "source_id": "branderku",
+        "source_name": "브랜더쿠",
+        "category": "marketing",
+        "title": "🍚뉴욕까지 진출한 국밥집의 4가지 브랜딩 전략",
+        "headline": "🍚뉴욕까지 진출한 국밥",
+        "url": "https://kill-the-newsletter.com/feeds/d3i8um66z0qrc6f975gm/entries/955exiiahh9t9wvyvgov3z5uhitm63ar0klvakf4.html",
+        "published": "2026-11-26T22:33:24+00:00",
+        "summary": "2026.11.27ㅣ 잘림 없이 보기 ㅣvol.415 날씨가 점점 쌀쌀해지는 이맘때, 에디터가 즐겨 찾는 음식이 있습니다. 바로 따뜻한 '국밥' 한 그릇인데요. 평소에도 다양한 국밥을 즐겨 먹고 동네 맛집을 찾아다니는 편입니다. 그동안 방문한 국밥집 중 브랜딩을 가장 잘하는 곳을 꼽으라면 저는 '옥동식'을 택할 겁니다. 맑은 돼지곰탕의 유행을 선도한 식당으로 뉴욕까지 진출했거든요. 뉴욕타임스는 \"매일 먹어도 질리지 않는 국물\"이라고 평가했죠. 옥동식이 이토록 주목받은 건 단순히 맛 때문만은 아닙니다. 음식을 내어주는 퍼포먼스부터 식",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -69,23 +69,138 @@
           "newsworthy": 0
         },
         "has_lead_image": true,
-        "image_url": "https://img2.stibee.com/8466_2723951_1743321418100018520.png?s34nuz9n?ajh5dn6a?177gfo8n",
-        "image_width_hint": 628
+        "image_url": "https://img2.stibee.com/17429_3537459_1787194670308977609.png",
+        "image_width_hint": 600
       }
     ]
   },
   "sections": {
     "marketing": [
       {
-        "id": "1ca828a7ab2f9737107c5ac306646b23",
+        "id": "1335c427497f2feb9cd79e55da0572c3",
         "source_id": "apnews_adrev",
         "source_name": "AP신문 광고평론",
         "category": "marketing",
-        "title": "바이럴을 광고로 확장한 '감다살' 마케팅…맥도날드 새광고",
-        "headline": "바이럴을 광고로 확장한",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053129",
-        "published": "2026-11-16T15:00:00+00:00",
-        "summary": "[AP신문 광고평론 No.1660] ※ 평가 기간: 2026년 11월 6일~2026년 11월 13일[AP신문 = 황지예 기자] 1660번째 AP신문 광고평론은 한국맥도날드가 지난 10월 21일 공개한 광고입니다.가수 존박이 등장해 맥도날드의 '새로운 아이콘'인 '빅아치(BIG ARCH)'를 소개합니다. 대형 햄버거 박스 화물을 통해 빅아치의 거대한 크기를 강조하고, 아메리칸 사이즈의 치아씨드 번에 두툼한 더블 비프 패티, 화이트 체다 치즈 등 제품 구성을 강조하며 든든한 만족감을 전달합니다.이번 광고는 앞서 존박이 '존이냐 박이냐'",
+        "title": "유쾌한 가족 드라마로 보험 문턱 낮추다…삼성화재 새광고",
+        "headline": "유쾌한 가족 드라마로 ",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053673",
+        "published": "2026-11-30T10:43:19+00:00",
+        "summary": "[AP신문 광고평론 No.1669] ※ 평가 기간: 2026년 11월 20일~2026년 11월 27일[AP신문 = 황지예 기자] 1669번째 AP신문 광고평론은 삼성화재가 지난 10월 13일 공개한 광고입니다.결혼한 딸을 둔 아버지가 사위를 가족으로 받아들이는 과정을 통해 맞춤형 모듈 시스템 보험 'THE FIT'의 가족결합 상품을 소개합니다.낯선 가족 구성원이 늘어나며 생기는 어색한 상황을 유쾌하게 담아내며 '가족이 많아지면 더욱 좋다'는 메시지를 전달하고, 통신사 요금제에서 익숙했던 가족결합 개념을 보험에 적용합니다.여행 말미엔",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": false,
+        "image_url": "https://cdn.apnews.kr/news/thumbnail/202611/3053673_88032_3535_v150.jpg",
+        "image_width_hint": 800
+      },
+      {
+        "id": "9d0d58e5b8bc61d1374b75a1b203d18d",
+        "source_id": "apnews_adrev",
+        "source_name": "AP신문 광고평론",
+        "category": "marketing",
+        "title": "'스초생' 성공 공식 영리하게 변주…투썸플레이스 새광고",
+        "headline": "'스초생' 성공 공식 ",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053637",
+        "published": "2026-11-28T09:00:00+00:00",
+        "summary": "[AP신문 광고평론 No.1668] ※ 평가 기간: 2026년 11월 13일~2026년 11월 20일[AP신문 = 황지예 기자] 1668번째 AP신문 광고평론은 투썸플레이스가 지난 11월 13일 공개한 홀리데이 시즌 광고입니다.아이돌그룹 아일릿(ILLIT)의 원희가 등장해 투썸플레이스의 대표 케이크 '스초생'을 새롭게 확장한 신제품 '크림탑 스초생(크초생)'을 소개합니다.동화 속 성냥팔이 소녀로 분한 원희가 \"스초생에… 크림을?\"이라며 호기심을 드러내고 성냥불을 켜자, 어둠 속에서 환상적인 신제품이 나타나며 연말의 설렘과 낭만적인",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": false,
+        "image_url": "https://cdn.apnews.kr/news/thumbnail/202611/3053637_87952_5959_v150.jpg",
+        "image_width_hint": 800
+      },
+      {
+        "id": "a4e744397cbd328e7cc1056be417d7b4",
+        "source_id": "apnews_adrev",
+        "source_name": "AP신문 광고평론",
+        "category": "marketing",
+        "title": "'빛나는 케이크'로 연말 분위기 예열한 뚜레쥬르 새광고",
+        "headline": "'빛나는 케이크'로 연",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053593",
+        "published": "2026-11-27T10:54:14+00:00",
+        "summary": "[AP신문 광고평론 No.1667] ※ 평가 기간: 2026년 11월 13일~2026년 11월 20일[AP신문 = 황지예 기자] 1667번째 AP신문 광고평론은 뚜레쥬르가 지난 11월 11일 공개한 연말 시즌 광고입니다.배우 이도현을 내세워 '눈부시게 신나는 홀리데이'를 콘셉트로 삼아, 뚜레쥬르의 대표 케이크인 '스트로베리 퀸'이 등장하며 크리스마스 파티가 시작되는 이야기를 담았습니다.특히 불을 끄면 야광으로 빛나는 ‘홀리데이 스트로베리 퀸’을 중심으로, 반짝이는 장식의 '홀리데이 블랙 퀸' 등 시즌 한정 케이크를 선보이며 제품의",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": false,
+        "image_url": "https://cdn.apnews.kr/news/thumbnail/202611/3053593_87895_34_v150.jpg",
+        "image_width_hint": 800
+      },
+      {
+        "id": "0d9402bd236b069a94fc3f32213af7b0",
+        "source_id": "apnews_adrev",
+        "source_name": "AP신문 광고평론",
+        "category": "marketing",
+        "title": "만두는 바꾸라더니, 광고는 그대로…오뚜기 새광고",
+        "headline": "만두는 바꾸라더니, 광",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053528",
+        "published": "2026-11-26T11:44:18+00:00",
+        "summary": "[AP신문 광고평론 No.1666] ※ 평가 기간: 2026년 11월 13일~2026년 11월 20일[AP신문 = 황지예 기자] 1666번째 AP신문 광고평론은 오뚜기가 지난 11월 7일 공개한 X.O.만두 광고입니다.배우 정해인을 모델로 내세워 \"이게 고기만두야? 공기 만두야?\"라는 질문을 던지며, 속이 부실한 기존 만두의 품질에 의문을 제기합니다.이어 정해인이 단호하게 \"이제 바꾸시죠, X.O.교자로\"라고 제안하며, 국산 돼지고기 100% 사용과 높은 고기 함량을 내세운 X.O.교자의 차별화된 품질을 강조합니다.'eXtra-Or",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": false,
+        "image_url": "https://cdn.apnews.kr/news/thumbnail/202611/3053528_87799_3414_v150.jpg",
+        "image_width_hint": 800
+      },
+      {
+        "id": "78015aa53a06f0d1237afabae802b03d",
+        "source_id": "apnews_adrev",
+        "source_name": "AP신문 광고평론",
+        "category": "marketing",
+        "title": "마법소녀와 함께 꿀알바를 '캐치캐치'…알바몬 새광고",
+        "headline": "마법소녀와 함께 꿀알바",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053440",
+        "published": "2026-11-24T11:29:57+00:00",
+        "summary": "[AP신문 광고평론 No.1665] ※ 평가 기간: 2026년 11월 13일~2026년 11월 20일[AP신문 = 황지예 기자] 1665번째 AP신문 광고평론은 알바몬이 지난 11월 6일 공개한 광고입니다.가수 최예나가 알바생을 지키는 화려한 마법소녀로 변신하며, 스윙스가 근로 조건을 제대로 지키지 않는 불량 사장으로 등장합니다.최예나의 히트곡 '캐치캐치를 이용해 '꿀알바를 캐치캐치', '불량알바 때치때치'와 같은 문구들로 자신에게 맞는 안전한 일자리를 찾을 수 있는 플랫폼으로서 알바몬의 역할을 강조합니다.알바몬은 수능 이후 첫 아",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": false,
+        "image_url": "https://cdn.apnews.kr/news/thumbnail/202611/3053440_87677_2926_v150.jpg",
+        "image_width_hint": 800
+      },
+      {
+        "id": "b684785d22a2069df3bfa9062033639b",
+        "source_id": "apnews_adrev",
+        "source_name": "AP신문 광고평론",
+        "category": "marketing",
+        "title": "이색적 연출로 '김장감' 살렸다…네이버 새광고",
+        "headline": "이색적 연출로 '김장감",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053408",
+        "published": "2026-11-23T13:00:00+00:00",
+        "summary": "[AP신문 광고평론 No.1664] ※ 평가 기간: 2026년 11월 13일~2026년 11월 20일[AP신문 = 황지예 기자] 1664번째 AP신문 광고평론은 네이버플러스 스토어가 지난 11월 4일 공개한 '김장대전' 광고입니다.배추와 무가 럭비공처럼 공중을 가르고, 사람들이 고무장갑을 끼고 몸을 날려 이것을 잡아채는 모습을 통해, 김장 재료를 선점하기 위한 치열한 경쟁을 역동적으로 표현합니다.'김장감이 최고조다'란 카피로 다가오는 김장철에 대한 관심을 환기하고, 매일 오전 10시 선착순 얼리버드 10% 할인 쿠폰 혜택을 소개하며",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -100,107 +215,15 @@
         "image_width_hint": 0
       },
       {
-        "id": "6492c82acf56755fe3811055b71fb5bf",
-        "source_id": "apnews_adrev",
-        "source_name": "AP신문 광고평론",
-        "category": "marketing",
-        "title": "월요일 아침에 맥주를…파격적 발상 돋보인 하이트진로 새광고",
-        "headline": "월요일 아침에 맥주를…",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053258",
-        "published": "2026-11-20T14:57:26+00:00",
-        "summary": "[AP신문 광고평론 No.1663] ※ 평가 기간: 2026년 11월 6일~2026년 11월 13일[AP신문 = 황지예 기자] 1663번째 AP신문 광고평론은 하이트진로가 지난 7월 30일 공개한 광고입니다.코미디언 김원훈이 등장해, 출근 시간이 됐으나 침대에서 좀처럼 일어나지 못하고 늦어서 허겁지겁 나가는 등 월요병에 시달리는 직장인의 모습을 보여줍니다.이때 출근길에 엄마가 건넨 '진짜 무알콜' 테라 제로를 마시고 월요병도 제로로 날려버리며 에너지를 얻습니다. 마지막엔 출근이 아니라 '예비군' 훈련이라는 허를 찌르는 반전 유머로",
-        "keywords": [],
-        "score_total": 0,
-        "score_breakdown": {
-          "relevance": 0,
-          "timeliness": 0,
-          "originality": 0,
-          "depth": 0,
-          "newsworthy": 0
-        },
-        "has_lead_image": false,
-        "image_url": null,
-        "image_width_hint": 0
-      },
-      {
-        "id": "3ef3d433a0b9bc8bfd4d6abf04188e5a",
-        "source_id": "apnews_adrev",
-        "source_name": "AP신문 광고평론",
-        "category": "marketing",
-        "title": "금융에 감성을 더한 변주…한화금융 PLUS 새 광고",
-        "headline": "금융에 감성을 더한 변",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053203",
-        "published": "2026-11-19T16:59:51+00:00",
-        "summary": "[AP신문 광고평론 No.1662] ※ 평가 기간: 2026년 11월 6일~2026년 11월 13일[AP신문 = 황지예 기자] 1662번째 AP신문 광고평론은 한화금융 'PLUS'가 지난 11월 2일 공개한 광고입니다.'PLUS'는 한화생명, 한화손해보험, 한화투자증권, 한화생명금융서비스, 한화자산운용 등 한화그룹의 5개 금융 계열사가 새롭게 선보인 통합 브랜드로, 고객의 일상과 삶의 단계에 맞춘 금융의 가치와 새로운 비전을 전달합니다.브랜드 필름 전반에 걸쳐 콘텐츠, 자녀를 위한 자산관리 서비스, 예술과 취향을 발견하는 공간, 그",
-        "keywords": [],
-        "score_total": 0,
-        "score_breakdown": {
-          "relevance": 0,
-          "timeliness": 0,
-          "originality": 0,
-          "depth": 0,
-          "newsworthy": 0
-        },
-        "has_lead_image": false,
-        "image_url": null,
-        "image_width_hint": 0
-      },
-      {
-        "id": "6d32c95ac5c28abd1bcbbef0a40b9263",
-        "source_id": "apnews_adrev",
-        "source_name": "AP신문 광고평론",
-        "category": "marketing",
-        "title": "일상으로 걸어 나온 '이브'로 팬심 겨냥…닌텐도 새광고",
-        "headline": "일상으로 걸어 나온 '",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053157",
-        "published": "2026-11-17T10:55:35+00:00",
-        "summary": "[AP신문 광고평론 No.1661] ※ 평가 기간: 2026년 11월 6일~2026년 11월 13일[AP신문 = 황지예 기자] 1661번째 AP신문 광고평론은 한국 닌텐도가 지난 11월 6일 공개한 광고입니다.국내 게임 개발사 시프트업(Shift Up)이 만든 싱글 플레이 액션 어드벤처 게임 '스텔라 블레이드 컴플리트 에디션'의 닌텐도 스위치 2 출시를 알리는 광고입니다.게임의 주인공 이브(EVE)가 게임 이용자들의 현실 속 일상에 등장해 공원에서 프리스비를 가로채거나 버스, 집에 나타나 함께 시간을 보내는 등, 이들과 교감하는 모",
-        "keywords": [],
-        "score_total": 0,
-        "score_breakdown": {
-          "relevance": 0,
-          "timeliness": 0,
-          "originality": 0,
-          "depth": 0,
-          "newsworthy": 0
-        },
-        "has_lead_image": false,
-        "image_url": null,
-        "image_width_hint": 0
-      },
-      {
-        "id": "dc7fb599bf4984dea52c96b85667cb5a",
-        "source_id": "apnews_adrev",
-        "source_name": "AP신문 광고평론",
-        "category": "marketing",
-        "title": "추억의 '미사' 소환한 회심의 일격…G마켓 새광고",
-        "headline": "추억의 '미사' 소환한",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053126",
-        "published": "2026-11-16T07:00:00+00:00",
-        "summary": "[AP신문 광고평론 No.1659] ※ 평가 기간: 2026년 11월 6일~2026년 11월 13일[AP신문 = 황지예 기자] 1659번째 AP신문 광고평론은 G마켓이 지난 11월 1일 공개한 광고입니다.배우 소지섭이 2004년 종영한 드라마 '미안하다, 사랑한다' 속 차무혁을 재현하며, \"밥 먹을래 나랑 뽀뽀할래?\"라고 드라마 속 명대사를 외칩니다.그러자 코미디언 김민경이 그의 질문에 \"밥! 밥이라고 몇 번을 말해!\"라고 단호하게 받아치며 예상 밖의 웃음을 선사합니다.이후 '11월, 미안하다 사야한다'라는 슬로건 아래, 식품부터",
-        "keywords": [],
-        "score_total": 0,
-        "score_breakdown": {
-          "relevance": 0,
-          "timeliness": 0,
-          "originality": 0,
-          "depth": 0,
-          "newsworthy": 0
-        },
-        "has_lead_image": false,
-        "image_url": null,
-        "image_width_hint": 0
-      },
-      {
-        "id": "aef1aeb5410a3186fe95f0b6b1519d87",
+        "id": "e161ba6803df996118327edfd13ce015",
         "source_id": "apnews_apm",
         "source_name": "AP신문 AD·PR·MEDIA",
         "category": "marketing",
-        "title": "[AP 미디어동향 11월 3주] 네이버뉴스제휴 합격률 '제로'",
+        "title": "[AP 미디어동향 11월 4주] TBS, 정규방송 재개…베테랑 방송인 집결",
         "headline": "[AP 미디어동향 11",
-        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053325",
-        "published": "2026-11-20T08:50:00+00:00",
-        "summary": "[AP신문 = 김강진기자][AP신문 미디어동향 11월 3주](11월 13일(금)~11월 19일(목)■ 올해 네이버 뉴스제휴 심사, 통과 '0곳'[네이버 뉴스 제휴] 심사에 참여한 언론사가 올해 최종 심사에서 단 한 곳도 통과하지 못했다. 제휴 심사에 신청한 607개사(콘텐츠 148, 검색제휴 459)중 정량평가를 통과한 243개사조차 14주간의 정성평가에서 최종 합격 기준을 충족한 언론사가 단 한 곳도 나오지 않은 것이다. 통과하지 못한 언론사는 12월말부터 재접수할 수 있다.┗ 뉴스제휴위는 이번 결과를 바탕으로 콘텐츠 및 검색 제",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3053618",
+        "published": "2026-11-27T08:20:00+00:00",
+        "summary": "[AP신문 = 김강진기자][AP신문 미디어동향 11월 4주](11월 20일(금)~11월 26일(목)■ TBS, 2년 2개월 만에 정규방송 재개[TBS]는 오는 12월 1일, 2024년 9월 30일부터 이어온 비상방송 체제를 마무리하고 2년 2개월 만에 정규방송을 재개한다고 밝혔다. 이번 정규방송 재개에는 오미희, 강석우, 배미향, 양수경 등 라디오계 베테랑 DJ들이 함께하며 TBS가 방송 정상화되는 날까지 일체의 출연료 없이 재능기부 형태로 프로그램 진행에 참여하기로 뜻을 모았다.■ CJ ENM 송출 중단 사태…방미통위 중재로 극적",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -217,15 +240,15 @@
     ],
     "economy": [
       {
-        "id": "3ec6fa347b0fac1f136ee60fbd188dec",
+        "id": "99fec947d5f3d6625510860e42ababb6",
         "source_id": "uppity",
         "source_name": "어피티 머니레터",
         "category": "economy",
-        "title": "한진칼 폭등, 여전한  ‘코리아 디스카운트’ 보여줘요",
-        "headline": "한진칼 폭등, 여전한 ",
-        "url": "https://uppity.co.kr/%ed%95%9c%ec%a7%84%ec%b9%bc-%ed%8f%ad%eb%93%b1-%ec%97%ac%ec%a0%84%ed%95%9c-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%94%94%ec%8a%a4%ec%b9%b4%ec%9a%b4%ed%8a%b8-%eb%b3%b4%ec%97%ac%ec%a4%98/",
-        "published": "2026-11-20T02:07:33+00:00",
-        "summary": "글, 모과 11월 가장 많이 오른 종목, 한진칼우예요 한진칼 우선주(한진칼우)는 19일 기준 투자경고종목으로 지정돼 있어요( 기업공시채널 ). 10월 30일 종가 기준 2만6300원으로 마감했던 한진칼우는 사흘 뒤인 11월 2일, 호반그룹이 한진칼 최대주주에 올라섰다는 보도가 나오자 주가가 뛰기 시작해 11월 5일 6만2000원으로 마감했어요. 4거래일 만에 136% 오른 거예요. 한국거래소는 다음 날인 6일 투자경고 딱지를 붙였어요 . 그러나 지정 당일인 6일에 상한가를 치고, 주말이 지난 9일에도 상한가를 치며 주가는 2거래일 ",
+        "title": "역대급 롤러코스터 시장, 12월에는 나아질까요?",
+        "headline": "역대급 롤러코스터 시장",
+        "url": "https://uppity.co.kr/%ec%97%ad%eb%8c%80%ea%b8%89-%eb%a1%a4%eb%9f%ac%ec%bd%94%ec%8a%a4%ed%84%b0-%ec%8b%9c%ec%9e%a5-12%ec%9b%94%ec%97%90%eb%8a%94-%eb%82%98%ec%95%84%ec%a7%88%ea%b9%8c%ec%9a%94/",
+        "published": "2026-11-30T01:54:47+00:00",
+        "summary": "글, JYP 엄청난 급등락을 보인 한 주였어요 지난 24일 코스피와 코스닥에서 모두 매수 사이드카가 발동되면서, 올해 두 시장의 사이드카 발동 횟수 가 101회에 이르렀어요. 사이드카는 주가지수 선물이 급등하거나 급락해 일정 기준을 넘으면 프로그램매매 주문의 효력을 5분간 정지하는 장치예요. 이후 25일 코스피에서는 매도 사이드카가, 27일 코스닥에서는 매수 사이드카가 발동됐어요. 올해 발동 횟수는 이미 글로벌 금융위기 때인 2008년의 45회보다 두 배 넘게 많아요. 이렇게 급등락을 거듭한 끝에 코스피는 전주보다 0.94% 오른 ",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -236,19 +259,19 @@
           "newsworthy": 0
         },
         "has_lead_image": true,
-        "image_url": "https://uppity.co.kr/wp-content/uploads/2026/11/niko-nieminen-E944cBacpPQ-unsplash.jpg",
+        "image_url": "https://uppity.co.kr/wp-content/uploads/2026/11/2147931108.jpg",
         "image_width_hint": 800
       },
       {
-        "id": "1714e68db0aed34c83ba30597320b7dc",
+        "id": "2cbe35d1c7e490a0dfe4ef2144729316",
         "source_id": "uppity",
         "source_name": "어피티 머니레터",
         "category": "economy",
-        "title": "💰코스피 하락하는 동안 다섯 배 뛴 종목은?",
-        "headline": "💰코스피 하락하는 동안",
-        "url": "https://uppity.co.kr/%f0%9f%92%b0%ec%bd%94%ec%8a%a4%ed%94%bc-%ed%95%98%eb%9d%bd%ed%95%98%eb%8a%94-%eb%8f%99%ec%95%88-%eb%8b%a4%ec%84%af-%eb%b0%b0-%eb%9b%b4-%ec%a2%85%eb%aa%a9%ec%9d%80/",
-        "published": "2026-11-20T01:29:55+00:00",
-        "summary": "#월배당 #인도증시 #금은가격 #휴머노이드 #결혼인식 2026. 11. 20. (금) | 구독하기 코스피 5,137.89 ▲ 70.45 (+1.39%) 코스닥 684.81 ▲ 22.00 (+3.32%) 원-달러 환율 1,330.00 ▼ 3.00 (-0.23%) 직전 거래일 오후 4시 30분 기준 어제 수능을 치른 모든 수험생 여러분, 정말 수고 많으셨어요. 긴 시간 쌓아온 노력이 하루의 시험으로 모두 설명되지는 않을 거예요. 결과를 기다리는 동안만큼은 점수와 평가에서 잠시 벗어나, 내가 좋아하는 것과 나를 편안하게 해주는 시간을 되",
+        "title": "💰100번 넘긴 사이드카, 12월엔 잠잠할까?",
+        "headline": "💰100번 넘긴 사이드",
+        "url": "https://uppity.co.kr/%f0%9f%92%b0100%eb%b2%88-%eb%84%98%ea%b8%b4-%ec%82%ac%ec%9d%b4%eb%93%9c%ec%b9%b4-12%ec%9b%94%ec%97%94-%ec%9e%a0%ec%9e%a0%ed%95%a0%ea%b9%8c/",
+        "published": "2026-11-30T01:48:43+00:00",
+        "summary": "#미국관세 #항공사합병 #트럼프계좌 #경제성장률 #종합부동산세 2026. 11. 30. (월) | 구독하기 &nbsp; 코스피 4,915.68 ▲ 204.47 (+4.34%) 코스닥 708.99 ▲ 53.28 (+8.13%) 원-달러 환율 1,337.90 ▼ 4.80 (-0.36%) 직전 거래일 오후 3시 30분 기준 영상 한 편을 몇 줄로 요약할 수 있는 시대예요. 하지만 요약된 글을 읽고 난 뒤 ‘그래서 이 뉴스가 내 돈과 무슨 상관이 있지?’라는 질문이 남는다면 정보를 받아들였다고 하기 어려워요. 라이브에선 궁금한 점을 바로 ",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -259,42 +282,19 @@
           "newsworthy": 0
         },
         "has_lead_image": true,
-        "image_url": "https://img2.stibee.com/8466_2723951_1743321418100018520.png?s34nuz9n?ajh5dn6a?177gfo8n?sadzwjuf",
+        "image_url": "https://img.stibee.com/8466_1716096336.png?1kyq6xss",
         "image_width_hint": 630
       },
       {
-        "id": "2eaa14dc32cb0bb44c277976583bf508",
+        "id": "d29f9fa0e15a31a2b24d48d867aa8b3c",
         "source_id": "uppity",
         "source_name": "어피티 머니레터",
         "category": "economy",
-        "title": "고창미식문화테마상권 | 혼자 가도, 둘이 가도 좋아! 구독자들이 직접 다녀온 고창 미식 탐험기 🍂",
-        "headline": "고창미식문화테마상권 |",
-        "url": "https://uppity.co.kr/%ed%98%bc%ec%9e%90-%ea%b0%80%eb%8f%84-%eb%91%98%ec%9d%b4-%ea%b0%80%eb%8f%84-%ec%a2%8b%ec%95%84-%ea%b5%ac%eb%8f%85%ec%9e%90%eb%93%a4%ec%9d%b4-%ec%a7%81%ec%a0%91-%eb%8b%a4%eb%85%80%ec%98%a8-%ea%b3%a0/",
-        "published": "2026-11-20T01:25:45+00:00",
-        "summary": "Sponsored by 고창미식문화테마상권 전북 고창 하면 무엇이 떠오르세요? 고인돌, 복분자, 풍천장어? 그런데 고창에는 이것 말고도 즐길 거리가 정말 많아요. 수십 년 된 맛집들이 모여 있는 골목부터 감성 카페가 있고요. 아름다운 도서관과 바닷가 글램핑장도 있죠. 지난 10~11월, 잘쓸레터 구독자님들이 ‘고창 미식탐험대’가 되어 고창 곳곳을 누비고 돌아왔어요. 혼자 떠나기도, 친구나 가족과 함께하기도 했어요. 취향은 달랐지만 고창에서만 만날 수 있는 특별한 음식을 먹었다는 건 같았답니다. 특히 고창 사람들이 많이 찾던 (구)고",
-        "keywords": [],
-        "score_total": 0,
-        "score_breakdown": {
-          "relevance": 0,
-          "timeliness": 0,
-          "originality": 0,
-          "depth": 0,
-          "newsworthy": 0
-        },
-        "has_lead_image": true,
-        "image_url": "https://uppity.co.kr/wp-content/uploads/2026/11/markus-winkler-1gkvpUCQkmA-unsplash-e1795137836368.jpg",
-        "image_width_hint": 800
-      },
-      {
-        "id": "182297250931f015dddb7ad27035bf40",
-        "source_id": "uppity",
-        "source_name": "어피티 머니레터",
-        "category": "economy",
-        "title": "👛남대문 너무 핫한데 일요일에 문 닫으면 직장인은 어떻게 하나?",
-        "headline": "👛남대문 너무 핫한데 ",
-        "url": "https://uppity.co.kr/%f0%9f%91%9b%eb%82%a8%eb%8c%80%eb%ac%b8-%eb%84%88%eb%ac%b4-%ed%95%ab%ed%95%9c%eb%8d%b0-%ec%9d%bc%ec%9a%94%ec%9d%bc%ec%97%90-%eb%ac%b8-%eb%8b%ab%ec%9c%bc%eb%a9%b4-%ec%a7%81%ec%9e%a5%ec%9d%b8%ec%9d%80/",
-        "published": "2026-11-20T01:18:46+00:00",
-        "summary": "실패 없는 소비, 잘쓸레터 구독하기 Vol. 205 I 26. 11. 20. 요즘 고영 PD의 인스타그램 알고리즘에 ‘장금이 테마 한복’이 정말 많이 떠요. 친구들끼리 단체로 궁녀 한복을 입고 궁궐에 몰려다니는 게 유행이라는데요. 심지어 인기가 너무 많아서 미리 예약하지 않으면 한복 대여점에서 빌리기도 어렵다고 해요. 인생 최애 드라마가 &lt;대장금&gt;인 고영 PD로서는 인생 처음으로 코스프레 욕구가 생겨버렸습니다. 빨리 수라간 궁녀나 의녀 차림을 하고 경복궁을 거닐어보고 싶어요. 같이 입어줄 친구도 이미 구했답니다. 고영 P",
+        "title": "👛 요즘 청도가 제철이라던데. 칭다오 말고 청도요!",
+        "headline": "👛 요즘 청도가 제철이",
+        "url": "https://uppity.co.kr/%f0%9f%91%9b-%ec%9a%94%ec%a6%98-%ec%b2%ad%eb%8f%84%ea%b0%80-%ec%a0%9c%ec%b2%a0%ec%9d%b4%eb%9d%bc%eb%8d%98%eb%8d%b0-%ec%b9%ad%eb%8b%a4%ec%98%a4-%eb%a7%90%ea%b3%a0-%ec%b2%ad%eb%8f%84%ec%9a%94/",
+        "published": "2026-11-27T00:46:33+00:00",
+        "summary": "실패 없는 소비, 잘쓸레터 구독하기 &nbsp; Vol. 205&nbsp; I &nbsp; 26. 11. 27. 오늘, 금요일은 그 이름도 유명한 블랙프라이데이 예요. 다음 주 월요일인 11월 30일은 사이버먼데이고요. 덕분에 지금 전 세계가 한창 세일 열풍이죠. 그런데 요즘 노트북이나 휴대폰 같은 전자기기는 가격이 워낙 많이 올라서 ‘블프’ 할인을 받아도 원래 가격에 사는 기분이랄까요? 그래도 이왕 할인 시즌이니 평소 눈여겨보던 물건이 있다면 잘 살펴보는 게 좋겠죠. 게임 업계도 ‘블프’ 할인에 한창이에요. 요즘 고영 PD 주변은",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -307,19 +307,17 @@
         "has_lead_image": true,
         "image_url": "https://img2.stibee.com/8466_2952003_1755498708678640871.png?w1nuq57j?ama2leos",
         "image_width_hint": 630
-      }
-    ],
-    "local": [
+      },
       {
-        "id": "47fdc98cd418562a66803561c6449cf4",
-        "source_id": "tambang",
-        "source_name": "탐방레터",
-        "category": "local",
-        "title": "⛰️ 장난감 사러 갔다가 거대한 절벽을 만났다",
-        "headline": "⛰️ 장난감 사러 갔다",
-        "url": "https://kill-the-newsletter.com/feeds/phih63fnixmpeoctfzle/entries/xx6j5xiznlraxjvis7c8abxpmm2ccrh5spba53q3.html",
-        "published": "2026-11-22T22:31:24+00:00",
-        "summary": "table { border-collapse: collapse; border: 0; border-spacing: 0; margin: 0; } div, td { padding: 0; } div { margin: 0 !important; } ul, li { margin: 0; } 96 웹에서 보기 대현님, AI 잘 쓰고 있나요? 🤖 요즘 AI 비서 한두 개쯤은 기본인 시대잖아요. 주변에는 2~3개씩 동시에 돌리는 분들도 많더라고요. 하지만 가끔은 AI가 일을 돕기는커녕, 사람이라면 10분 만에 끝낼 일을 빙빙 돌려 더 복잡하게 만들곤 해",
+        "id": "afcc249787b6ccca8b8ff2968fda5c51",
+        "source_id": "uppity",
+        "source_name": "어피티 머니레터",
+        "category": "economy",
+        "title": "강남3구에서 한강벨트 일부까지 서울 아파트값 하락세가 번져요",
+        "headline": "강남3구에서 한강벨트 ",
+        "url": "https://uppity.co.kr/%ea%b0%95%eb%82%a83%ea%b5%ac%ec%97%90%ec%84%9c-%ed%95%9c%ea%b0%95%eb%b2%a8%ed%8a%b8-%ec%9d%bc%eb%b6%80%ea%b9%8c%ec%a7%80-%ec%84%9c%ec%9a%b8-%ec%95%84%ed%8c%8c%ed%8a%b8%ea%b0%92-%ed%95%98%eb%9d%bd/",
+        "published": "2026-11-27T00:41:54+00:00",
+        "summary": "글, 모과 강남3구에 이어 광진·영등포도 내렸어요 석 달 넘게 이어진 강남권 아파트값 하락세가 한강벨트 일부로 번졌어요. 한국부동산원이 26일 발표한 주간 통계 에 따르면 11월 23일 기준 서울 25개 자치구 중 9곳에서 아파트값이 내렸어요. 송파(-0.50%)와 강남(-0.34%)은 전주보다 낙폭이 커졌고, 서초(-0.30%)도 하락세를 이어갔어요. 한강벨트에서는 광진·영등포가 각각 0.01% 내려 하락 전환했지만, 마포는 0.02% 올랐어요. 대출 규제로 자금 여력이 있는 매수자만 남으면서, 한강벨트에 위치한 집을 팔고 강남으",
         "keywords": [],
         "score_total": 0,
         "score_breakdown": {
@@ -330,14 +328,39 @@
           "newsworthy": 0
         },
         "has_lead_image": true,
-        "image_url": "https://img2.stibee.com/thumbnail/1Y7ECXlKSxQ-thumb.png",
+        "image_url": "https://uppity.co.kr/wp-content/uploads/2026/11/katherine-medelo-HFB5BGSbFKc-unsplash.jpg",
+        "image_width_hint": 800
+      }
+    ],
+    "local": [
+      {
+        "id": "d35944723ad36886e5a1beec9fd13175",
+        "source_id": "tambang",
+        "source_name": "탐방레터",
+        "category": "local",
+        "title": "🎄크리스마스트리가 원래 '먹는 것'이었다고요?!",
+        "headline": "🎄크리스마스트리가 원래",
+        "url": "https://kill-the-newsletter.com/feeds/phih63fnixmpeoctfzle/entries/rld4f7s6e8mk2coettambw9ahsb1lj8vpxx6x4i8.html",
+        "published": "2026-11-29T22:31:36+00:00",
+        "summary": "table { border-collapse: collapse; border: 0; border-spacing: 0; margin: 0; } div, td { padding: 0; } div { margin: 0 !important; } ul, li { margin: 0; } 96 웹에서 보기 대현님, 집에 트리 설치하셨나요? 저는 미루고 미루다가 그래도 12월이 오기 전, 겨우 설치 완료했습니다. 그런데 트리가 원래… 먹는 거였대요! (๑°ㅁ°๑)...? 유럽 일부 지역에서는 나무에 사과와 견과류, 과자를 매달고 크리스마스가 되면 ",
+        "keywords": [],
+        "score_total": 0,
+        "score_breakdown": {
+          "relevance": 0,
+          "timeliness": 0,
+          "originality": 0,
+          "depth": 0,
+          "newsworthy": 0
+        },
+        "has_lead_image": true,
+        "image_url": "https://img2.stibee.com/63191_3721870_1795745590491595334.png",
         "image_width_hint": 630
       }
     ]
   },
   "build_meta": {
-    "total_articles_collected": 18,
-    "ai_processed": 18,
+    "total_articles_collected": 21,
+    "ai_processed": 21,
     "estimated_cost_usd": 0.0,
     "token_usage": {
       "input_tokens": 0,
